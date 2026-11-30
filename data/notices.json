@@ -2,7 +2,7 @@
   "schema": 1,
   "rev": 24,
   "changed": false,
-  "generated_at": "2026-11-30T07:47:01.507Z",
+  "generated_at": "2026-11-30T08:17:01.668Z",
   "today": "2026-11-30",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -13,9 +13,9 @@
       "ok": true,
       "count": 9,
       "parsed": 15,
-      "fetched_at": "2026-11-30T07:47:01.941Z",
+      "fetched_at": "2026-11-30T08:17:02.278Z",
       "error": null,
-      "ms": 434,
+      "ms": 610,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,9 +24,9 @@
       "ok": true,
       "count": 2,
       "parsed": 15,
-      "fetched_at": "2026-11-30T07:47:02.984Z",
+      "fetched_at": "2026-11-30T08:17:02.475Z",
       "error": null,
-      "ms": 1043,
+      "ms": 197,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
@@ -35,9 +35,9 @@
       "ok": true,
       "count": 5,
       "parsed": 15,
-      "fetched_at": "2026-11-30T07:47:03.076Z",
+      "fetched_at": "2026-11-30T08:17:02.628Z",
       "error": null,
-      "ms": 92,
+      "ms": 153,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 0,
       "parsed": 15,
-      "fetched_at": "2026-11-30T07:47:04.118Z",
+      "fetched_at": "2026-11-30T08:17:02.900Z",
       "error": null,
-      "ms": 1042,
+      "ms": 272,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,9 +76,9 @@
       "name": "班级群消息",
       "ok": true,
       "count": 3,
-      "fetched_at": "2026-11-30T07:47:04.349Z",
+      "fetched_at": "2026-11-30T08:17:03.401Z",
       "error": null,
-      "ms": 231
+      "ms": 500
     }
   ],
   "items": [
@@ -100,7 +100,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-30T07:17:03.658Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-0a9ea5dd9d70",
@@ -120,7 +120,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-30T07:17:03.658Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-e6d372ea2829",
@@ -141,7 +141,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-27T05:47:03.571Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-57d0be7160a4",
@@ -161,7 +161,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-26T08:47:03.653Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-22a88de9590c",
@@ -181,7 +181,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-25T09:47:06.037Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-487bef91b3d2",
@@ -221,7 +221,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-24T01:17:03.988Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-cc7bcb378941",
@@ -242,7 +242,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-24T01:17:03.988Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-b80c06620d4a",
@@ -262,7 +262,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-24T01:17:03.988Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "qq-e5d947223635",
@@ -282,7 +282,7 @@
       "course": "",
       "no": "N003",
       "first_seen": "2026-11-17T05:47:02.448Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "qq-14c65d7ca141",
@@ -302,7 +302,7 @@
       "course": "",
       "no": "N001",
       "first_seen": "2026-11-17T05:47:02.448Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "web-4892e7c11d67",
@@ -323,7 +323,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-24T01:17:03.988Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     },
     {
       "id": "qq-a8632e497b64",
@@ -344,7 +344,7 @@
       "course": "数据结构与算法I",
       "no": "N004",
       "first_seen": "2026-11-13T05:06:36.398Z",
-      "last_seen": "2026-11-30T07:47:04.560Z"
+      "last_seen": "2026-11-30T08:17:03.844Z"
     }
   ],
   "counts": {

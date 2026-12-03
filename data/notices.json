@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "rev": 27,
-  "changed": true,
-  "generated_at": "2026-12-03T00:47:02.629Z",
+  "changed": false,
+  "generated_at": "2026-12-03T01:17:01.736Z",
   "today": "2026-12-03",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -12,36 +12,36 @@
       "name": "教务处 · 通知公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-03T00:47:24.854Z",
+      "fetched_at": "2026-12-03T01:17:23.821Z",
       "error": "fetch failed",
-      "ms": 22224
+      "ms": 22085
     },
     {
       "id": "jwc-xsksgg",
       "name": "教务处 · 学生考试公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-03T00:47:47.089Z",
+      "fetched_at": "2026-12-03T01:17:45.868Z",
       "error": "fetch failed",
-      "ms": 22235
+      "ms": 22046
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-03T00:48:09.285Z",
+      "fetched_at": "2026-12-03T01:18:07.925Z",
       "error": "fetch failed",
-      "ms": 22196
+      "ms": 22057
     },
     {
       "id": "jwc-jcgg",
       "name": "教务处 · 教材公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-03T00:48:31.519Z",
+      "fetched_at": "2026-12-03T01:18:30.250Z",
       "error": "fetch failed",
-      "ms": 22234
+      "ms": 22324
     },
     {
       "id": "scse-tzgg",
@@ -68,9 +68,9 @@
       "name": "班级群消息",
       "ok": true,
       "count": 2,
-      "fetched_at": "2026-12-03T00:48:32.418Z",
+      "fetched_at": "2026-12-03T01:18:30.485Z",
       "error": null,
-      "ms": 898
+      "ms": 234
     }
   ],
   "items": [
@@ -275,7 +275,7 @@
       "course": "",
       "no": "N001",
       "first_seen": "2026-11-17T05:47:02.448Z",
-      "last_seen": "2026-12-03T00:48:32.626Z"
+      "last_seen": "2026-12-03T01:18:30.685Z"
     },
     {
       "id": "qq-a8632e497b64",
@@ -296,7 +296,7 @@
       "course": "数据结构与算法I",
       "no": "N004",
       "first_seen": "2026-11-13T05:06:36.398Z",
-      "last_seen": "2026-12-03T00:48:32.626Z"
+      "last_seen": "2026-12-03T01:18:30.685Z"
     }
   ],
   "counts": {

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "rev": 29,
+  "rev": 30,
   "changed": true,
-  "generated_at": "2026-12-04T02:47:01.868Z",
+  "generated_at": "2026-12-04T09:17:02.622Z",
   "today": "2026-12-04",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -11,11 +11,11 @@
       "id": "jwc-tzgg",
       "name": "教务处 · 通知公告",
       "ok": true,
-      "count": 8,
+      "count": 11,
       "parsed": 15,
-      "fetched_at": "2026-12-04T02:47:02.370Z",
+      "fetched_at": "2026-12-04T09:17:04.305Z",
       "error": null,
-      "ms": 502,
+      "ms": 1683,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,20 +24,20 @@
       "ok": true,
       "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-04T02:47:05.826Z",
+      "fetched_at": "2026-12-04T09:17:04.478Z",
       "error": null,
-      "ms": 3456,
+      "ms": 173,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "parsed": 15,
-      "fetched_at": "2026-12-04T02:47:06.258Z",
+      "fetched_at": "2026-12-04T09:17:04.814Z",
       "error": null,
-      "ms": 432,
+      "ms": 335,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-04T02:47:06.474Z",
+      "fetched_at": "2026-12-04T09:17:05.114Z",
       "error": null,
-      "ms": 216,
+      "ms": 299,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,12 +76,73 @@
       "name": "班级群消息",
       "ok": true,
       "count": 2,
-      "fetched_at": "2026-12-04T02:47:06.766Z",
+      "fetched_at": "2026-12-04T09:17:06.092Z",
       "error": null,
-      "ms": 292
+      "ms": 978
     }
   ],
   "items": [
+    {
+      "id": "web-34ea60631823",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于公布电子科技大学“创·见·未来”第六届新工科教育学生作品展获奖名单的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1128/24556.htm",
+      "published": "2026-12-04",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-04T09:17:06.311Z",
+      "last_seen": "2026-12-04T09:17:06.311Z"
+    },
+    {
+      "id": "web-f5b199bf2019",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于第二十届“本科教学优秀奖”拟获奖名单的公示",
+      "url": "https://www.jwc.uestc.edu.cn/info/1128/24553.htm",
+      "published": "2026-12-04",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-04T09:17:06.311Z",
+      "last_seen": "2026-12-04T09:17:06.311Z"
+    },
+    {
+      "id": "web-6642bf919a85",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "2026年电子科技大学第十七届ACM趣味程序设计竞赛获奖名单公示",
+      "url": "https://www.jwc.uestc.edu.cn/info/1127/24541.htm",
+      "published": "2026-12-02",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务",
+        "竞赛"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-04T09:17:06.311Z",
+      "last_seen": "2026-12-04T09:17:06.311Z"
+    },
     {
       "id": "web-888f602f99f0",
       "kind": "web",
@@ -101,7 +162,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-04T02:47:07.010Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-0daa74d9490d",
@@ -121,7 +182,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-30T07:17:03.658Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-e6d372ea2829",
@@ -142,7 +203,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-04T02:47:07.010Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-0a9ea5dd9d70",
@@ -162,7 +223,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-30T07:17:03.658Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-57d0be7160a4",
@@ -182,7 +243,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-26T08:47:03.653Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-22a88de9590c",
@@ -202,7 +263,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-25T09:47:06.037Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-487bef91b3d2",
@@ -242,7 +303,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-04T02:47:07.010Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "web-cc7bcb378941",
@@ -263,7 +324,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-04T02:47:07.010Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "qq-14c65d7ca141",
@@ -283,7 +344,7 @@
       "course": "",
       "no": "N001",
       "first_seen": "2026-11-17T05:47:02.448Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     },
     {
       "id": "qq-a8632e497b64",
@@ -304,12 +365,12 @@
       "course": "数据结构与算法I",
       "no": "N004",
       "first_seen": "2026-11-13T05:06:36.398Z",
-      "last_seen": "2026-12-04T02:47:07.010Z"
+      "last_seen": "2026-12-04T09:17:06.311Z"
     }
   ],
   "counts": {
-    "total": 11,
-    "web": 9,
+    "total": 14,
+    "web": 12,
     "qq": 2
   }
 }

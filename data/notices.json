@@ -2,7 +2,7 @@
   "schema": 1,
   "rev": 31,
   "changed": false,
-  "generated_at": "2026-12-05T08:47:02.405Z",
+  "generated_at": "2026-12-05T09:17:01.761Z",
   "today": "2026-12-05",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -12,36 +12,36 @@
       "name": "教务处 · 通知公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-05T08:47:24.510Z",
+      "fetched_at": "2026-12-05T09:17:23.861Z",
       "error": "fetch failed",
-      "ms": 22105
+      "ms": 22100
     },
     {
       "id": "jwc-xsksgg",
       "name": "教务处 · 学生考试公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-05T08:47:46.532Z",
+      "fetched_at": "2026-12-05T09:17:45.917Z",
       "error": "fetch failed",
-      "ms": 22022
+      "ms": 22056
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-05T08:48:08.562Z",
+      "fetched_at": "2026-12-05T09:18:07.963Z",
       "error": "fetch failed",
-      "ms": 22030
+      "ms": 22046
     },
     {
       "id": "jwc-jcgg",
       "name": "教务处 · 教材公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-05T08:48:30.588Z",
+      "fetched_at": "2026-12-05T09:18:30.001Z",
       "error": "fetch failed",
-      "ms": 22026
+      "ms": 22038
     },
     {
       "id": "scse-tzgg",
@@ -68,9 +68,9 @@
       "name": "班级群消息",
       "ok": true,
       "count": 1,
-      "fetched_at": "2026-12-05T08:48:31.164Z",
+      "fetched_at": "2026-12-05T09:18:30.249Z",
       "error": null,
-      "ms": 576
+      "ms": 247
     }
   ],
   "items": [
@@ -315,7 +315,7 @@
       "course": "",
       "no": "N001",
       "first_seen": "2026-11-17T05:47:02.448Z",
-      "last_seen": "2026-12-05T08:48:31.371Z"
+      "last_seen": "2026-12-05T09:18:30.445Z"
     }
   ],
   "counts": {

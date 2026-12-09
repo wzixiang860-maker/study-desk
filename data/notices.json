@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "rev": 35,
+  "rev": 36,
   "changed": true,
-  "generated_at": "2026-12-09T04:47:02.846Z",
+  "generated_at": "2026-12-09T07:47:02.115Z",
   "today": "2026-12-09",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -11,11 +11,11 @@
       "id": "jwc-tzgg",
       "name": "教务处 · 通知公告",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "parsed": 15,
-      "fetched_at": "2026-12-09T04:47:03.123Z",
+      "fetched_at": "2026-12-09T07:47:02.630Z",
       "error": null,
-      "ms": 276,
+      "ms": 515,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,9 +24,9 @@
       "ok": true,
       "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-09T04:47:03.189Z",
+      "fetched_at": "2026-12-09T07:47:02.923Z",
       "error": null,
-      "ms": 66,
+      "ms": 292,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
@@ -35,9 +35,9 @@
       "ok": true,
       "count": 6,
       "parsed": 15,
-      "fetched_at": "2026-12-09T04:47:03.259Z",
+      "fetched_at": "2026-12-09T07:47:03.024Z",
       "error": null,
-      "ms": 70,
+      "ms": 101,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-09T04:47:03.580Z",
+      "fetched_at": "2026-12-09T07:47:03.640Z",
       "error": null,
-      "ms": 321,
+      "ms": 616,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -74,11 +74,10 @@
     {
       "id": "qq-bot",
       "name": "班级群消息",
-      "ok": true,
-      "count": 1,
-      "fetched_at": "2026-12-09T04:47:04.588Z",
-      "error": null,
-      "ms": 1008
+      "ok": false,
+      "count": 0,
+      "fetched_at": "2026-12-09T07:47:03.841Z",
+      "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
   "items": [
@@ -100,7 +99,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-09T04:47:04.829Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-8cb3eafc5701",
@@ -120,7 +119,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T06:47:05.530Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-e13074360936",
@@ -141,7 +140,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T03:47:07.546Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-1e3749aa748e",
@@ -163,7 +162,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T03:47:07.546Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-34ea60631823",
@@ -183,7 +182,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-04T09:17:06.311Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-f5b199bf2019",
@@ -224,7 +223,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T03:47:07.546Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-c63e8bb621ce",
@@ -245,7 +244,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T03:47:07.546Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-888f602f99f0",
@@ -266,7 +265,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T03:47:07.546Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-0daa74d9490d",
@@ -286,7 +285,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-30T07:17:03.658Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-e6d372ea2829",
@@ -307,7 +306,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-08T03:47:07.546Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-0a9ea5dd9d70",
@@ -327,7 +326,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-30T07:17:03.658Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-57d0be7160a4",
@@ -347,7 +346,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-26T08:47:03.653Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     },
     {
       "id": "web-22a88de9590c",
@@ -367,32 +366,12 @@
       "course": "",
       "no": "",
       "first_seen": "2026-11-25T09:47:06.037Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
-    },
-    {
-      "id": "qq-14c65d7ca141",
-      "kind": "qq",
-      "source": "qq-bot",
-      "source_name": "班级群消息",
-      "title": "考试的",
-      "url": "",
-      "published": "2026-11-17",
-      "summary": "考试的",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "考试"
-      ],
-      "person": "凉薄",
-      "course": "",
-      "no": "N001",
-      "first_seen": "2026-11-17T05:47:02.448Z",
-      "last_seen": "2026-12-09T04:47:04.829Z"
+      "last_seen": "2026-12-09T07:47:03.980Z"
     }
   ],
   "counts": {
-    "total": 15,
+    "total": 14,
     "web": 14,
-    "qq": 1
+    "qq": 0
   }
 }

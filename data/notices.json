@@ -2,7 +2,7 @@
   "schema": 1,
   "rev": 38,
   "changed": false,
-  "generated_at": "2026-12-10T06:47:01.362Z",
+  "generated_at": "2026-12-10T07:17:01.373Z",
   "today": "2026-12-10",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -12,36 +12,36 @@
       "name": "教务处 · 通知公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-10T06:47:23.504Z",
+      "fetched_at": "2026-12-10T07:17:23.658Z",
       "error": "fetch failed",
-      "ms": 22142
+      "ms": 22285
     },
     {
       "id": "jwc-xsksgg",
       "name": "教务处 · 学生考试公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-10T06:47:45.633Z",
+      "fetched_at": "2026-12-10T07:17:46.016Z",
       "error": "fetch failed",
-      "ms": 22129
+      "ms": 22358
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-10T06:48:07.811Z",
+      "fetched_at": "2026-12-10T07:18:08.286Z",
       "error": "fetch failed",
-      "ms": 22177
+      "ms": 22270
     },
     {
       "id": "jwc-jcgg",
       "name": "教务处 · 教材公告",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-10T06:48:29.969Z",
+      "fetched_at": "2026-12-10T07:18:30.514Z",
       "error": "fetch failed",
-      "ms": 22157
+      "ms": 22228
     },
     {
       "id": "scse-tzgg",
@@ -68,7 +68,7 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-10T06:48:30.102Z",
+      "fetched_at": "2026-12-10T07:18:30.651Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],

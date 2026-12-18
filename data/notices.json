@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "rev": 50,
+  "rev": 51,
   "changed": true,
-  "generated_at": "2026-12-17T05:17:03.094Z",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T05:17:02.839Z",
+  "today": "2026-12-18",
   "refresh_seconds": 600,
   "retention_days": 14,
   "sources": [
@@ -13,9 +13,9 @@
       "ok": true,
       "count": 15,
       "parsed": 15,
-      "fetched_at": "2026-12-17T05:17:03.375Z",
+      "fetched_at": "2026-12-18T05:17:03.285Z",
       "error": null,
-      "ms": 281,
+      "ms": 444,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,9 +24,9 @@
       "ok": true,
       "count": 4,
       "parsed": 15,
-      "fetched_at": "2026-12-17T05:17:03.486Z",
+      "fetched_at": "2026-12-18T05:17:03.402Z",
       "error": null,
-      "ms": 111,
+      "ms": 117,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
@@ -35,9 +35,9 @@
       "ok": true,
       "count": 10,
       "parsed": 15,
-      "fetched_at": "2026-12-17T05:17:03.544Z",
+      "fetched_at": "2026-12-18T05:17:03.522Z",
       "error": null,
-      "ms": 57,
+      "ms": 119,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 0,
       "parsed": 15,
-      "fetched_at": "2026-12-17T05:17:03.616Z",
+      "fetched_at": "2026-12-18T05:17:03.659Z",
       "error": null,
-      "ms": 71,
+      "ms": 137,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,11 +76,31 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-17T05:17:03.862Z",
+      "fetched_at": "2026-12-18T05:17:03.942Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
   "items": [
+    {
+      "id": "web-182563c830e2",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于2026年“拓竹科技”奖教金拟获奖名单的公示",
+      "url": "https://www.jwc.uestc.edu.cn/info/1128/24633.htm",
+      "published": "2026-12-18",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-18T05:17:04.125Z",
+      "last_seen": "2026-12-18T05:17:04.125Z"
+    },
     {
       "id": "web-dceb958d0a20",
       "kind": "web",
@@ -100,7 +120,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-3fedeef60851",
@@ -120,7 +140,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T04:47:03.011Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-6694cd4e5e9d",
@@ -140,7 +160,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-bdd1c4419b99",
@@ -160,7 +180,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-56cd452b43a0",
@@ -181,7 +201,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-8fd12a299293",
@@ -201,7 +221,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-e303744092e3",
@@ -221,7 +241,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-fcf6e8d5216c",
@@ -241,7 +261,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-96247b99fcba",
@@ -262,7 +282,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T04:17:03.343Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-78135cf139a8",
@@ -283,7 +303,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-10T10:47:02.888Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-7a04063e0ac1",
@@ -303,7 +323,28 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-10T10:47:02.888Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
+    },
+    {
+      "id": "web-047a8ecc111e",
+      "kind": "web",
+      "source": "jwc-xsksgg",
+      "source_name": "教务处 · 学生考试公告",
+      "title": "全国大学外语四六级考试耳机租借及售卖安排",
+      "url": "https://www.jwc.uestc.edu.cn/info/1126/24604.htm",
+      "published": "2026-12-09",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务",
+        "考试"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-18T05:17:04.125Z",
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-6dc06b630614",
@@ -323,7 +364,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-5cfea97607d0",
@@ -345,7 +386,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-cbae14ad97b5",
@@ -366,28 +407,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-10T07:47:02.647Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
-    },
-    {
-      "id": "web-f3910467a6ea",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "全国大学外语四六级考试耳机租借及售卖安排",
-      "url": "https://www.jwc.uestc.edu.cn/info/1126/24604.htm",
-      "published": "2026-12-09",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务",
-        "考试"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-10T07:47:02.647Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-36c08af81202",
@@ -428,7 +448,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-09T08:17:03.410Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-8cb3eafc5701",
@@ -469,7 +489,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-6e19d542e5d7",
@@ -491,7 +511,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-17T05:17:04.051Z"
+      "last_seen": "2026-12-18T05:17:04.125Z"
     },
     {
       "id": "web-34ea60631823",
@@ -535,8 +555,8 @@
     }
   ],
   "counts": {
-    "total": 22,
-    "web": 22,
+    "total": 23,
+    "web": 23,
     "qq": 0
   }
 }

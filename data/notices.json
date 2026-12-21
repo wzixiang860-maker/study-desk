@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "rev": 53,
+  "rev": 54,
   "changed": true,
-  "generated_at": "2026-12-18T16:17:01.864Z",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-21T02:47:02.325Z",
+  "today": "2026-12-21",
   "refresh_seconds": 600,
   "retention_days": 14,
   "sources": [
@@ -13,9 +13,9 @@
       "ok": true,
       "count": 15,
       "parsed": 15,
-      "fetched_at": "2026-12-18T16:17:02.136Z",
+      "fetched_at": "2026-12-21T02:47:02.834Z",
       "error": null,
-      "ms": 272,
+      "ms": 509,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,9 +24,9 @@
       "ok": true,
       "count": 5,
       "parsed": 15,
-      "fetched_at": "2026-12-18T16:17:02.195Z",
+      "fetched_at": "2026-12-21T02:47:03.034Z",
       "error": null,
-      "ms": 58,
+      "ms": 200,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
@@ -35,9 +35,9 @@
       "ok": true,
       "count": 11,
       "parsed": 15,
-      "fetched_at": "2026-12-18T16:17:02.257Z",
+      "fetched_at": "2026-12-21T02:47:03.429Z",
       "error": null,
-      "ms": 62,
+      "ms": 395,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 0,
       "parsed": 15,
-      "fetched_at": "2026-12-18T16:17:02.339Z",
+      "fetched_at": "2026-12-21T02:47:05.205Z",
       "error": null,
-      "ms": 82,
+      "ms": 1776,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,11 +76,31 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-18T16:17:02.453Z",
+      "fetched_at": "2026-12-21T02:47:05.461Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
   "items": [
+    {
+      "id": "web-ae2382fbd2d2",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于组织开展“四川省2024—2026年高等教育人才培养质量和教学改革项目”结题验收工作的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1128/24637.htm",
+      "published": "2026-12-21",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-21T02:47:05.698Z",
+      "last_seen": "2026-12-21T02:47:05.698Z"
+    },
     {
       "id": "web-182563c830e2",
       "kind": "web",
@@ -99,7 +119,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:17:04.125Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-5327567e606b",
@@ -120,7 +140,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-15bded57bfca",
@@ -141,7 +161,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-dceb958d0a20",
@@ -162,7 +182,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-3fedeef60851",
@@ -182,7 +202,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T04:47:03.011Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-6694cd4e5e9d",
@@ -202,7 +222,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-bdd1c4419b99",
@@ -222,7 +242,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-56cd452b43a0",
@@ -243,7 +263,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-8fd12a299293",
@@ -263,7 +283,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-e303744092e3",
@@ -283,7 +303,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-fcf6e8d5216c",
@@ -303,7 +323,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-96247b99fcba",
@@ -324,7 +344,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T04:17:03.343Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-78135cf139a8",
@@ -345,7 +365,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-10T10:47:02.888Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-7a04063e0ac1",
@@ -365,7 +385,29 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-10T10:47:02.888Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
+    },
+    {
+      "id": "web-c05c9a565e7b",
+      "kind": "web",
+      "source": "jwc-xsswgg",
+      "source_name": "教务处 · 学生事务公告",
+      "title": "关于开展华为AI讲座报名的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1127/24608.htm",
+      "published": "2026-12-09",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务",
+        "报名",
+        "讲座"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-21T02:47:05.698Z",
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-1509ddd40380",
@@ -386,7 +428,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-047a8ecc111e",
@@ -407,7 +449,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:17:04.125Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-6dc06b630614",
@@ -427,29 +469,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
-    },
-    {
-      "id": "web-5cfea97607d0",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "关于开展华为AI讲座报名的通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1127/24608.htm",
-      "published": "2026-12-09",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务",
-        "报名",
-        "讲座"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     },
     {
       "id": "web-36c08af81202",
@@ -531,12 +551,12 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-18T16:17:02.543Z"
+      "last_seen": "2026-12-21T02:47:05.698Z"
     }
   ],
   "counts": {
-    "total": 22,
-    "web": 22,
+    "total": 23,
+    "web": 23,
     "qq": 0
   }
 }

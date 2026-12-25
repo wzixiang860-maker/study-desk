@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "rev": 61,
+  "rev": 62,
   "changed": true,
-  "generated_at": "2026-12-25T09:17:01.783Z",
-  "today": "2026-12-25",
+  "generated_at": "2026-12-25T16:17:02.257Z",
+  "today": "2026-12-26",
   "refresh_seconds": 600,
   "retention_days": 14,
   "sources": [
@@ -11,33 +11,33 @@
       "id": "jwc-tzgg",
       "name": "教务处 · 通知公告",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "parsed": 14,
-      "fetched_at": "2026-12-25T09:17:02.045Z",
+      "fetched_at": "2026-12-25T16:17:02.557Z",
       "error": null,
-      "ms": 262,
+      "ms": 300,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
       "id": "jwc-xsksgg",
       "name": "教务处 · 学生考试公告",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-25T09:17:02.422Z",
+      "fetched_at": "2026-12-25T16:17:02.616Z",
       "error": null,
-      "ms": 377,
+      "ms": 59,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "parsed": 15,
-      "fetched_at": "2026-12-25T09:17:02.739Z",
+      "fetched_at": "2026-12-25T16:17:02.672Z",
       "error": null,
-      "ms": 317,
+      "ms": 56,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 0,
       "parsed": 15,
-      "fetched_at": "2026-12-25T09:17:03.073Z",
+      "fetched_at": "2026-12-25T16:17:02.731Z",
       "error": null,
-      "ms": 334,
+      "ms": 59,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,7 +76,7 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-25T09:17:03.204Z",
+      "fetched_at": "2026-12-25T16:17:03.008Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
@@ -99,7 +99,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-25T09:17:03.308Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-6725bca389a8",
@@ -119,7 +119,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-25T04:17:06.199Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-abe3427070d8",
@@ -139,7 +139,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-24T08:47:04.973Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-1fe9d9e0e1f9",
@@ -159,7 +159,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-527ba465dca9",
@@ -180,7 +180,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-22T05:17:03.117Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-e8258da74a43",
@@ -200,7 +200,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-ae2382fbd2d2",
@@ -220,7 +220,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-21T02:47:05.698Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-182563c830e2",
@@ -261,7 +261,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-15bded57bfca",
@@ -282,7 +282,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-dceb958d0a20",
@@ -303,7 +303,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-3fedeef60851",
@@ -323,7 +323,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T04:47:03.011Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-6694cd4e5e9d",
@@ -343,7 +343,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     },
     {
       "id": "web-bdd1c4419b99",
@@ -363,114 +363,12 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
-    },
-    {
-      "id": "web-56cd452b43a0",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "关于2026-2027-1学期大学体育重新学习的考试通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1126/24617.htm",
-      "published": "2026-12-11",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务",
-        "考试"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-25T09:17:03.308Z"
-    },
-    {
-      "id": "web-8fd12a299293",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "关于公布电子科技大学第二十届 “本科教学优秀奖”获奖人员名单的通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1128/24616.htm",
-      "published": "2026-12-11",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-25T08:47:03.080Z"
-    },
-    {
-      "id": "web-e303744092e3",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "关于开展2026年核心通识课程和“专业写作基础”课程优秀作业评选的通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1128/24615.htm",
-      "published": "2026-12-11",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-25T08:17:03.846Z"
-    },
-    {
-      "id": "web-fcf6e8d5216c",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "关于2026-2027-2学期实验二次排课工作安排的通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1120/24613.htm",
-      "published": "2026-12-11",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-24T08:17:03.617Z"
-    },
-    {
-      "id": "web-96247b99fcba",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "电子科技大学2027年度创新实践与国际教育周建设专项申报通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1121/24614.htm",
-      "published": "2026-12-11",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务",
-        "报名"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-11T04:17:03.343Z",
-      "last_seen": "2026-12-24T14:47:02.122Z"
+      "last_seen": "2026-12-25T16:17:03.256Z"
     }
   ],
   "counts": {
-    "total": 19,
-    "web": 19,
+    "total": 14,
+    "web": 14,
     "qq": 0
   }
 }

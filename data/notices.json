@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "rev": 59,
+  "rev": 60,
   "changed": true,
-  "generated_at": "2026-12-24T08:47:01.537Z",
-  "today": "2026-12-24",
+  "generated_at": "2026-12-25T04:17:02.398Z",
+  "today": "2026-12-25",
   "refresh_seconds": 600,
   "retention_days": 14,
   "sources": [
@@ -13,31 +13,31 @@
       "ok": true,
       "count": 15,
       "parsed": 15,
-      "fetched_at": "2026-12-24T08:47:01.825Z",
+      "fetched_at": "2026-12-25T04:17:03.534Z",
       "error": null,
-      "ms": 288,
+      "ms": 1136,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
       "id": "jwc-xsksgg",
       "name": "教务处 · 学生考试公告",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "parsed": 15,
-      "fetched_at": "2026-12-24T08:47:01.885Z",
+      "fetched_at": "2026-12-25T04:17:04.161Z",
       "error": null,
-      "ms": 60,
+      "ms": 626,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "parsed": 15,
-      "fetched_at": "2026-12-24T08:47:01.949Z",
+      "fetched_at": "2026-12-25T04:17:05.471Z",
       "error": null,
-      "ms": 64,
+      "ms": 1310,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 0,
       "parsed": 15,
-      "fetched_at": "2026-12-24T08:47:04.556Z",
+      "fetched_at": "2026-12-25T04:17:05.886Z",
       "error": null,
-      "ms": 2607,
+      "ms": 415,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,11 +76,31 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-24T08:47:04.770Z",
+      "fetched_at": "2026-12-25T04:17:06.090Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
   "items": [
+    {
+      "id": "web-6725bca389a8",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于开展2026年度国家级、省级实验教学示范中心和虚拟仿真实验教学中心总结工作的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1120/24651.htm",
+      "published": "2026-12-25",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-25T04:17:06.199Z",
+      "last_seen": "2026-12-25T04:17:06.199Z"
+    },
     {
       "id": "web-abe3427070d8",
       "kind": "web",
@@ -99,7 +119,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-24T08:47:04.973Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-1fe9d9e0e1f9",
@@ -119,7 +139,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-527ba465dca9",
@@ -140,7 +160,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-22T05:17:03.117Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-e8258da74a43",
@@ -160,7 +180,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-ae2382fbd2d2",
@@ -180,7 +200,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-21T02:47:05.698Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-182563c830e2",
@@ -221,7 +241,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-15bded57bfca",
@@ -242,7 +262,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-dceb958d0a20",
@@ -263,7 +283,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-3fedeef60851",
@@ -283,7 +303,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T04:47:03.011Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-6694cd4e5e9d",
@@ -303,7 +323,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-bdd1c4419b99",
@@ -323,7 +343,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-56cd452b43a0",
@@ -344,7 +364,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-8fd12a299293",
@@ -364,7 +384,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-e303744092e3",
@@ -384,7 +404,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T11:17:03.554Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
+      "last_seen": "2026-12-25T04:17:06.199Z"
     },
     {
       "id": "web-fcf6e8d5216c",
@@ -425,53 +445,12 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-11T04:17:03.343Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
-    },
-    {
-      "id": "web-01820c391dce",
-      "kind": "web",
-      "source": "jwc-xsksgg",
-      "source_name": "教务处 · 学生考试公告",
-      "title": "2026-2027-1学期“数字系统实验I”考试（含重修）通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1126/24612.htm",
-      "published": "2026-12-10",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务",
-        "考试"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-24T08:47:04.973Z"
-    },
-    {
-      "id": "web-7a04063e0ac1",
-      "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
-      "title": "关于2026-2027-2学期本科教学课表公示的通知",
-      "url": "https://www.jwc.uestc.edu.cn/info/1121/24609.htm",
-      "published": "2026-12-10",
-      "summary": "",
-      "deadline": "",
-      "expired": false,
-      "tags": [
-        "教务"
-      ],
-      "person": "",
-      "course": "",
-      "no": "",
-      "first_seen": "2026-12-10T10:47:02.888Z",
-      "last_seen": "2026-12-21T16:17:02.962Z"
+      "last_seen": "2026-12-24T14:47:02.122Z"
     }
   ],
   "counts": {
-    "total": 19,
-    "web": 19,
+    "total": 18,
+    "web": 18,
     "qq": 0
   }
 }

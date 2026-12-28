@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "rev": 62,
-  "changed": false,
-  "generated_at": "2026-12-26T05:47:02.930Z",
-  "today": "2026-12-26",
+  "rev": 63,
+  "changed": true,
+  "generated_at": "2026-12-28T06:47:01.651Z",
+  "today": "2026-12-28",
   "refresh_seconds": 600,
   "retention_days": 14,
   "sources": [
@@ -11,11 +11,11 @@
       "id": "jwc-tzgg",
       "name": "教务处 · 通知公告",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "parsed": 14,
-      "fetched_at": "2026-12-26T05:47:03.353Z",
+      "fetched_at": "2026-12-28T06:47:01.966Z",
       "error": null,
-      "ms": 423,
+      "ms": 314,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,20 +24,20 @@
       "ok": true,
       "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-26T05:47:03.425Z",
+      "fetched_at": "2026-12-28T06:47:02.037Z",
       "error": null,
-      "ms": 72,
+      "ms": 71,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": true,
-      "count": 7,
+      "count": 9,
       "parsed": 15,
-      "fetched_at": "2026-12-26T05:47:03.487Z",
+      "fetched_at": "2026-12-28T06:47:02.108Z",
       "error": null,
-      "ms": 62,
+      "ms": 71,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 0,
       "parsed": 15,
-      "fetched_at": "2026-12-26T05:47:03.580Z",
+      "fetched_at": "2026-12-28T06:47:02.182Z",
       "error": null,
-      "ms": 93,
+      "ms": 73,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,11 +76,52 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-26T05:47:04.010Z",
+      "fetched_at": "2026-12-28T06:47:02.441Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
   "items": [
+    {
+      "id": "web-21ced4e86db2",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于做好优秀本科生申请课程免听或免修管理的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1125/24658.htm",
+      "published": "2026-12-28",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务",
+        "报名"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-28T06:47:02.676Z",
+      "last_seen": "2026-12-28T06:47:02.676Z"
+    },
+    {
+      "id": "web-0bc6ccb7bc3f",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于2027年元旦节放假期间本科教学安排的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1125/24657.htm",
+      "published": "2026-12-28",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-28T06:47:02.676Z",
+      "last_seen": "2026-12-28T06:47:02.676Z"
+    },
     {
       "id": "web-e97315965ae5",
       "kind": "web",
@@ -99,7 +140,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-25T09:17:03.308Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-6725bca389a8",
@@ -119,7 +160,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-25T04:17:06.199Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-abe3427070d8",
@@ -139,7 +180,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-24T08:47:04.973Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-1fe9d9e0e1f9",
@@ -159,7 +200,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-527ba465dca9",
@@ -180,7 +221,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-22T05:17:03.117Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-e8258da74a43",
@@ -200,7 +241,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-ae2382fbd2d2",
@@ -220,7 +261,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-21T02:47:05.698Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-182563c830e2",
@@ -261,7 +302,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-15bded57bfca",
@@ -282,7 +323,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-18T05:47:03.831Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-dceb958d0a20",
@@ -303,7 +344,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T07:47:03.419Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-3fedeef60851",
@@ -323,7 +364,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-16T04:47:03.011Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-6694cd4e5e9d",
@@ -343,7 +384,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T07:17:04.920Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-28T06:47:02.676Z"
     },
     {
       "id": "web-bdd1c4419b99",
@@ -363,12 +404,12 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-15T04:47:05.999Z",
-      "last_seen": "2026-12-26T05:47:04.124Z"
+      "last_seen": "2026-12-27T16:47:02.901Z"
     }
   ],
   "counts": {
-    "total": 14,
-    "web": 14,
+    "total": 16,
+    "web": 16,
     "qq": 0
   }
 }

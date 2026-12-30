@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "rev": 69,
+  "rev": 70,
   "changed": true,
-  "generated_at": "2026-12-30T07:17:01.839Z",
+  "generated_at": "2026-12-30T11:47:01.953Z",
   "today": "2026-12-30",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -13,9 +13,9 @@
       "ok": true,
       "count": 14,
       "parsed": 14,
-      "fetched_at": "2026-12-30T07:17:02.414Z",
+      "fetched_at": "2026-12-30T11:47:02.348Z",
       "error": null,
-      "ms": 574,
+      "ms": 395,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
     },
     {
@@ -24,20 +24,20 @@
       "ok": true,
       "count": 2,
       "parsed": 15,
-      "fetched_at": "2026-12-30T07:17:03.084Z",
+      "fetched_at": "2026-12-30T11:47:02.590Z",
       "error": null,
-      "ms": 670,
+      "ms": 242,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "parsed": 15,
-      "fetched_at": "2026-12-30T07:17:03.328Z",
+      "fetched_at": "2026-12-30T11:47:02.819Z",
       "error": null,
-      "ms": 244,
+      "ms": 228,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "count": 1,
       "parsed": 15,
-      "fetched_at": "2026-12-30T07:17:03.732Z",
+      "fetched_at": "2026-12-30T11:47:03.071Z",
       "error": null,
-      "ms": 404,
+      "ms": 252,
       "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
     },
     {
@@ -76,11 +76,31 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-30T07:17:03.899Z",
+      "fetched_at": "2026-12-30T11:47:03.224Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
   "items": [
+    {
+      "id": "web-f203fdded39f",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "关于启动2027年“暑期国际学堂”工作的通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1120/24670.htm",
+      "published": "2026-12-30",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-30T11:47:03.425Z",
+      "last_seen": "2026-12-30T11:47:03.425Z"
+    },
     {
       "id": "web-8875895aa859",
       "kind": "web",
@@ -99,7 +119,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-30T07:17:04.005Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-4d93abfc9895",
@@ -119,7 +139,28 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-30T07:17:04.005Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
+    },
+    {
+      "id": "web-0bef721cbae1",
+      "kind": "web",
+      "source": "jwc-tzgg",
+      "source_name": "教务处 · 通知公告",
+      "title": "2027年电子科技大学生物医学工程创新设计竞赛通知",
+      "url": "https://www.jwc.uestc.edu.cn/info/1127/24664.htm",
+      "published": "2026-12-29",
+      "summary": "",
+      "deadline": "",
+      "expired": false,
+      "tags": [
+        "教务",
+        "竞赛"
+      ],
+      "person": "",
+      "course": "",
+      "no": "",
+      "first_seen": "2026-12-30T11:47:03.425Z",
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-c92db6d6b1dc",
@@ -140,7 +181,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T13:47:02.626Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-ab20d072f331",
@@ -160,7 +201,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T06:47:08.687Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-54914309e2d1",
@@ -180,7 +221,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T06:17:04.961Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-f0e650c5116f",
@@ -201,7 +242,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T06:17:04.961Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-d75c0a4ab730",
@@ -222,7 +263,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T06:17:04.961Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-21ced4e86db2",
@@ -243,7 +284,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-28T06:47:02.676Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-0bc6ccb7bc3f",
@@ -263,7 +304,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-28T06:47:02.676Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-4099ef107af7",
@@ -283,7 +324,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-28T10:17:03.190Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-e97315965ae5",
@@ -303,7 +344,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-25T09:17:03.308Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-6725bca389a8",
@@ -323,7 +364,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-25T04:17:06.199Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-abe3427070d8",
@@ -346,10 +387,10 @@
       "last_seen": "2026-12-30T07:17:04.005Z"
     },
     {
-      "id": "web-1fe9d9e0e1f9",
+      "id": "web-7241f93c65ce",
       "kind": "web",
-      "source": "jwc-tzgg",
-      "source_name": "教务处 · 通知公告",
+      "source": "jwc-xsswgg",
+      "source_name": "教务处 · 学生事务公告",
       "title": "2026-2027-1学期 “大学物理I”、“大学物理” 重新学习考前答疑安排的通知",
       "url": "https://www.jwc.uestc.edu.cn/info/1125/24641.htm",
       "published": "2026-12-23",
@@ -362,8 +403,8 @@
       "person": "",
       "course": "",
       "no": "",
-      "first_seen": "2026-12-23T10:17:04.236Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "first_seen": "2026-12-30T11:47:03.425Z",
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-3fa24cd9dadb",
@@ -384,7 +425,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-30T07:17:04.005Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-309a335a8d3c",
@@ -404,7 +445,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T13:47:02.626Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-ae2382fbd2d2",
@@ -465,7 +506,7 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T06:47:08.687Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     },
     {
       "id": "web-4b6306735229",
@@ -486,12 +527,12 @@
       "course": "",
       "no": "",
       "first_seen": "2026-12-29T06:17:04.961Z",
-      "last_seen": "2026-12-30T07:17:04.005Z"
+      "last_seen": "2026-12-30T11:47:03.425Z"
     }
   ],
   "counts": {
-    "total": 20,
-    "web": 20,
+    "total": 22,
+    "web": 22,
     "qq": 0
   }
 }

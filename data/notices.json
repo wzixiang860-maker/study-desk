@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "rev": 71,
-  "changed": true,
-  "generated_at": "2026-12-31T16:17:01.790Z",
+  "changed": false,
+  "generated_at": "2027-01-01T04:47:02.169Z",
   "today": "2027-01-01",
   "refresh_seconds": 600,
   "retention_days": 14,
@@ -10,46 +10,38 @@
     {
       "id": "jwc-tzgg",
       "name": "教务处 · 通知公告",
-      "ok": true,
-      "count": 14,
-      "parsed": 14,
-      "fetched_at": "2026-12-31T16:17:02.078Z",
-      "error": null,
-      "ms": 288,
-      "final_url": "https://www.jwc.uestc.edu.cn/tzgg.htm"
+      "ok": false,
+      "count": 0,
+      "fetched_at": "2027-01-01T04:47:24.354Z",
+      "error": "fetch failed",
+      "ms": 22185
     },
     {
       "id": "jwc-xsksgg",
       "name": "教务处 · 学生考试公告",
-      "ok": true,
-      "count": 1,
-      "parsed": 15,
-      "fetched_at": "2026-12-31T16:17:02.146Z",
-      "error": null,
-      "ms": 68,
-      "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg/xsksgg.htm"
+      "ok": false,
+      "count": 0,
+      "fetched_at": "2027-01-01T04:47:46.556Z",
+      "error": "fetch failed",
+      "ms": 22201
     },
     {
       "id": "jwc-xsswgg",
       "name": "教务处 · 学生事务公告",
-      "ok": true,
-      "count": 9,
-      "parsed": 15,
-      "fetched_at": "2026-12-31T16:17:02.225Z",
-      "error": null,
-      "ms": 79,
-      "final_url": "https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm"
+      "ok": false,
+      "count": 0,
+      "fetched_at": "2027-01-01T04:48:08.651Z",
+      "error": "fetch failed",
+      "ms": 22095
     },
     {
       "id": "jwc-jcgg",
       "name": "教务处 · 教材公告",
-      "ok": true,
-      "count": 1,
-      "parsed": 15,
-      "fetched_at": "2026-12-31T16:17:02.287Z",
-      "error": null,
-      "ms": 62,
-      "final_url": "https://www.jwc.uestc.edu.cn/tzgg/jsswgg/jcgg.htm"
+      "ok": false,
+      "count": 0,
+      "fetched_at": "2027-01-01T04:48:30.747Z",
+      "error": "fetch failed",
+      "ms": 22096
     },
     {
       "id": "scse-tzgg",
@@ -76,7 +68,7 @@
       "name": "班级群消息",
       "ok": false,
       "count": 0,
-      "fetched_at": "2026-12-31T16:17:02.621Z",
+      "fetched_at": "2027-01-01T04:48:30.981Z",
       "error": "Python 解析失败：Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.\r"
     }
   ],
